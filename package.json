@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/preact": "^5.0.2",
+    "@astrojs/preact": "^5.1.0",
     "@primer/react-brand": "^0.65.1",
     "@tailwindcss/vite": "^4.2.2",
     "astro": "^6.0.7",
